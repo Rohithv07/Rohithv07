@@ -64,11 +64,11 @@
 📩 Latest Blog Posts
 	
 <!-- BLOG-POST-LIST:START -->
+- [Design Patterns: Builder Pattern](https://dev.to/rohithv07/design-patterns-builder-pattern-3fbf)
 - [Design Patterns: Simple Factory vs Factory Method Pattern](https://dev.to/rohithv07/design-patterns-simple-factory-vs-factory-method-pattern-3dpf)
 - [Design Patterns: Singleton Design Pattern](https://dev.to/rohithv07/design-patterns-singleton-design-pattern-hd1)
 - [Episode 1: Scaling 101 — Vertical vs. Horizontal](https://dev.to/rohithv07/episode-1-scaling-101-vertical-vs-horizontal-1hak)
 - [Track My Cash: Building a Secure, Decoupled Ledger with Spring Boot, Vanilla JS, and Gemini](https://dev.to/rohithv07/track-my-cash-building-a-secure-decoupled-ledger-with-spring-boot-vanilla-js-and-gemini-2d79)
-- [Building a Full-Stack Bookkeeping Ledger Using Antigravity](https://dev.to/rohithv07/building-a-full-stack-bookkeeping-ledger-using-antigravity-fd0)
 <!-- BLOG-POST-LIST:END -->
 	
 

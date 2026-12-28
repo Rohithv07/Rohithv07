@@ -64,11 +64,11 @@
 📩 Latest Blog Posts
 	
 <!-- BLOG-POST-LIST:START -->
+- [Design Patterns: Composite Pattern](https://dev.to/rohithv07/design-patterns-composite-pattern-4d7n)
 - [Design Patterns: Facade Pattern](https://dev.to/rohithv07/design-patterns-facade-pattern-501g)
 - [Design Patterns: Decorator Pattern](https://dev.to/rohithv07/design-patterns-decorator-pattern-2il4)
 - [Design Patterns: Adapter Pattern](https://dev.to/rohithv07/design-patterns-adapter-pattern-2jh8)
 - [Design Patterns: Prototype Pattern](https://dev.to/rohithv07/design-patterns-abstract-factory-pattern-1bim)
-- [Design Patterns: Abstract Factory Pattern](https://dev.to/rohithv07/design-patterns-abstract-factory-pattern-5c1j)
 <!-- BLOG-POST-LIST:END -->
 	
 

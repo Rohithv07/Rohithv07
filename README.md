@@ -64,11 +64,11 @@
 📩 Latest Blog Posts
 	
 <!-- BLOG-POST-LIST:START -->
+- [Design Patterns: Bridge Pattern](https://dev.to/rohithv07/design-patterns-bridge-pattern-4mnl)
 - [Design Patterns: Proxy Pattern](https://dev.to/rohithv07/design-patterns-proxy-pattern-3a74)
 - [Design Patterns: Composite Pattern](https://dev.to/rohithv07/design-patterns-composite-pattern-4d7n)
 - [Design Patterns: Facade Pattern](https://dev.to/rohithv07/design-patterns-facade-pattern-501g)
 - [Design Patterns: Decorator Pattern](https://dev.to/rohithv07/design-patterns-decorator-pattern-2il4)
-- [Design Patterns: Adapter Pattern](https://dev.to/rohithv07/design-patterns-adapter-pattern-2jh8)
 <!-- BLOG-POST-LIST:END -->
 	
 

@@ -64,11 +64,11 @@
 📩 Latest Blog Posts
 	
 <!-- BLOG-POST-LIST:START -->
+- [Design Patterns: Observer Pattern](https://dev.to/rohithv07/design-patterns-observer-pattern-4om2)
 - [Design Patterns: Iterator Pattern](https://dev.to/rohithv07/design-patterns-iterator-pattern-5bc1)
 - [Design Patterns: Flyweight Pattern](https://dev.to/rohithv07/design-patterns-flyweight-pattern-2pma)
 - [Design Patterns: Bridge Pattern](https://dev.to/rohithv07/design-patterns-bridge-pattern-4mnl)
 - [Design Patterns: Proxy Pattern](https://dev.to/rohithv07/design-patterns-proxy-pattern-3a74)
-- [Design Patterns: Composite Pattern](https://dev.to/rohithv07/design-patterns-composite-pattern-4d7n)
 <!-- BLOG-POST-LIST:END -->
 	
 
